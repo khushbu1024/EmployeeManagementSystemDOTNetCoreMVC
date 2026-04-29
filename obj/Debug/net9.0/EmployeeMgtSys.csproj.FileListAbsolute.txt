@@ -1,0 +1,7 @@
+C:\Users\patel\gitProject\EmployeeMgtSys\obj\Debug\net9.0\EmployeeMgtSys.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\patel\gitProject\EmployeeMgtSys\obj\Debug\net9.0\EmployeeMgtSys.AssemblyInfoInputs.cache
+C:\Users\patel\gitProject\EmployeeMgtSys\obj\Debug\net9.0\EmployeeMgtSys.AssemblyInfo.cs
+C:\Users\patel\gitProject\EmployeeMgtSys\obj\Debug\net9.0\EmployeeMgtSys.csproj.CoreCompileInputs.cache
+C:\Users\patel\gitProject\EmployeeMgtSys\obj\Debug\net9.0\EmployeeMgtSys.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\patel\gitProject\EmployeeMgtSys\obj\Debug\net9.0\EmployeeMgtSys.RazorAssemblyInfo.cache
+C:\Users\patel\gitProject\EmployeeMgtSys\obj\Debug\net9.0\EmployeeMgtSys.RazorAssemblyInfo.cs
